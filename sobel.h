@@ -10,6 +10,14 @@ extern int num_threads;
 extern int Kx[3][3];
 extern int Ky[3][3];
 
-// Thread function argument - TODO
+// Thread function argument
+struct sobelParams {
+    int start;
+    int end;
+};
 
-// Function declarations - TODO
+// Function declarations
+void* sobel(void* args);
+int applyHorizontalKernel(int region[3][3]);
+int applyVerticalKernel(int region[3][3]);
+void freeInputOutputImageArrays();
