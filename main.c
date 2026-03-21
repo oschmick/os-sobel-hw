@@ -125,6 +125,7 @@ int main(int argc, char *argv[]) {
 
     // Free allocated memory
     freeInputOutputImageArrays();
+    free(data);
     free(array1D);
     free(threads);
     free(args);
